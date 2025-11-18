@@ -24,9 +24,9 @@ Durante a reunião, foi defininido quem seria o _Product Owner_ e o _Scrum Maste
 
 * Bruno Tarquino Silva(SM) - 99, 100
 * Marcos Andre Batista Ribeiro - 104, 105
-* Pedro Saldanha Peregrino -
+* Pedro Saldanha Peregrino - 101, 102, 108, 109
 * Vítor Matos Guimrães(PO) - 98, 103, 111 
-* William Alves Virissimo -
+* William Alves Virissimo - 110, 112
 
 
 # Branches
