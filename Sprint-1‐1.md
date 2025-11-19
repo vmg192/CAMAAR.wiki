@@ -22,8 +22,8 @@ Para a primeira entrega da primeira sprint, fizemos uma reunião e, juntos, defi
 
 Durante a reunião, foi defininido quem seria o _Product Owner_ e o _Scrum Master_ da equipe. A distribuição de tasks foi feita da seguinte maneira:
 
-* Bruno Tarquino Silva(SM) - 99, 100
-* Marcos Andre Batista Ribeiro - 104, 105
+* Bruno Tarquino Silva - 99, 100
+* Marcos Andre Batista Ribeiro(SM) - 104, 105
 * Pedro Saldanha Peregrino - 101, 102, 108, 109
 * Vítor Matos Guimrães(PO) - 98, 103, 111 
 * William Alves Virissimo - 110, 112
