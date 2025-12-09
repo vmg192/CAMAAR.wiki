@@ -13,6 +13,21 @@ Bruno Tarquinio Silva(PO): #24, #25, #30, #31, #32, #33
 
 Pedro Saldanha Peregrino: #26, #27, #28, #29, #35, #36, #37
 
+- branch: branch_pedro_1 - Issues #26 e #27 
+Implementada a migration para a tabela turmas e implementado o Model Turma correspondente, adicionando validações de presença para garantir a integridade dos dados cadastrais.
+
+-branch: branch_pedro_1 - Issues #28
+ Implementada a tabela associativa matricula_turmas contendo as chaves estrangeiras para usuário e turma, além do campo papel. 
+
+-branch: branch_pedro_1 - #29
+Implementadas as associações has_many :through nos models User e Turma para efetivar o relacionamento N:N entre usuários e turmas.
+
+-branch: branch_pedro_1 - Issue #35 
+Geradas as classes ApplicationMailer e UserMailer, preparando a infraestrutura necessária para o envio de notificações e senhas, e implementada a configuração do ambiente de desenvolvimento para disparo de e-mails, configurado letter_opener e as definições de host.
+
+-branch: branch_pedro_1 - Issues #36 e #37
+ Implementado o SigaaImportService, uma classe de serviço responsável por ler e processar arquivos JSON/CSV, a implementação utiliza transações e lógica de upsert (find_or_initialize_by) para criar ou atualizar Turmas e Usuários. O fluxo inclui a geração automática de senhas seguras para novos usuários e o disparo imediato do e-mail com as credenciais.
+
 Marcos André Batista Ribeiro: #21, #22, #23, #38, #39, #40, #41, #42, #43
 
 - branch: infra/CriarArquivodeCoresTheme-MVP_21 - Issue #21
