@@ -5,3 +5,8 @@ Para a entrega da segunda sprint fizemos uma reunião e definimos os papéis de 
 # Divisão dos cenários e papéis
 
 Durante a reunião, foi defininido quem seria o Product Owner e o Scrum Master da equipe. A distribuição de tarefas foi feita da seguinte maneira:
+
+- Bruno Tarquinio Silva(PO): #24, #25, #30, #31, #32, #33
+
+
+
