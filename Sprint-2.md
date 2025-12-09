@@ -8,5 +8,7 @@ Durante a reunião, foi defininido quem seria o Product Owner e o Scrum Master d
 
 - Bruno Tarquinio Silva(PO): #24, #25, #30, #31, #32, #33
 
+- Pedro Saldanha Peregrino: #26, #27, #28, #29, #35, #36, #37
+
 
 
