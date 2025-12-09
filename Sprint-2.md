@@ -9,7 +9,7 @@ Durante a reunião, foi defininido quem seria o Product Owner e o Scrum Master d
 - Bruno Tarquinio Silva(PO): #24, #25, #30, #31, #32, #33
 - Pedro Saldanha Peregrino: #26, #27, #28, #29, #35, #36, #37
 
-### Marcos André Batista Ribeiro: #21, #22, #23, #38, #39, #40, #41, #42, #43
+Marcos André Batista Ribeiro: #21, #22, #23, #38, #39, #40, #41, #42, #43
 
 - branch: infra/CriarArquivodeCoresTheme-MVP_21 - Issue #21
 Adicionado a configuração de cores e fontes do projeto no arquivo application.css do tailwind, para que facilitasse a criação dos componentes de acordo com o mockup de tela presente no figma.
