@@ -6,7 +6,10 @@ Para a entrega da segunda sprint fizemos uma reunião e definimos os papéis de 
 
 Durante a reunião, foi defininido quem seria o Product Owner e o Scrum Master da equipe. A distribuição de tarefas foi feita da seguinte maneira:
 
-- Bruno Tarquinio Silva(PO): #24, #25, #30, #31, #32, #33
+Bruno Tarquinio Silva(PO): #24, #25, #30, #31, #32, #33
+
+- branch: branch_bruno_1 - Implementadas as migrations e as models para as entidades Usuario, Modelo e Pergunta. Foi configurada a autenticação segura de usuários utilizando has_secure_password (BCrypt) com validações de unicidade e presença para login, email e matrícula, além de outros campos. Para a gestão de templates, foi estabelecido o relacionamento entre Modelo e Pergunta com suporte a armazenamento em formato json.
+
 - Pedro Saldanha Peregrino: #26, #27, #28, #29, #35, #36, #37
 
 Marcos André Batista Ribeiro: #21, #22, #23, #38, #39, #40, #41, #42, #43
