@@ -2,9 +2,23 @@
 
 Para a entrega da segunda sprint fizemos uma reunião e definimos os papéis de cada um dos 5 integrantes, atribuindo 7 tarefas do backlog para cada um. Cada integrante realizou suas tarefas com o objetivo de completar o MVP.
 
+Fizemos as divisões das issues de acordo com o que achamos ser necessário para o MVP. Cada issue que será discutida aqui está listada na aba "Issues" do repositório, e podem ser vistas no kanban que foi utilizado: https://github.com/users/vmg192/projects/1/views/1
+
+As features implementadas estão no comentário das issues que contem "MVP" em seu título. Fizemos a divisão para que cada issue fosse com a menor complexidade possível, e que todas fossem levar o mesmo tempo.
+
+Todas as issues que estão como Accepted foram icluidas por meio de um PR, utilizando as branches descritas a seguir, na sprint 2. Cada participante do grupo ficou responsável por escrever a sua parte aqui na wiki.
+
 # Divisão dos cenários e papéis
 
 Durante a reunião, foi defininido quem seria o Product Owner e o Scrum Master da equipe. A distribuição de tarefas foi feita da seguinte maneira:
+
+Vítor Matos Guimarães(SM): #20, #34, #44, #45, #46, #51, #56, #57, #76
+
+Fiz as minha implementações nas branches branch_vitor_1, branch_vitor_2 e branch_vitor_teste. 
+
+As duas primeiras contem as implementaçcões presentes nos PRs https://github.com/vmg192/CAMAAR/pull/74 e https://github.com/vmg192/CAMAAR/pull/75.
+
+A branch branch_vitor_teste contem todos os ajustes que foram necessários para fazer o site rodar. Além disso, ela possui o teste BDD para uma das features desenvolvida, mas não foi possível implementar os outros. No entanto, por meio de uma navegação manual é esperado que o website tenha a implementação correta para as features do MVP.
 
 Bruno Tarquinio Silva(PO): #24, #25, #30, #31, #32, #33
 
@@ -45,6 +59,8 @@ Implementado os componentes visuais reutilizáveis do figma como card, menu late
 - branch: frontend/adiciona-dashboard-admin - Issue #43
 Implementado o componente visual do dashboard admin de acordo com o figma.
 
+
+William:
 
 
 
