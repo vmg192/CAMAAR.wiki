@@ -28,5 +28,5 @@ Mudanças feitas durante a refatoração, por cada participante:
 - Correção de problemas na interface de usuário e limpeza de arquivos em locais inadequados
 
 ### [Infra](https://github.com/vmg192/CAMAAR/tree/chore/simplecov-config)
-- Configuração das gemas necessárias para a sprint3, (rubycritic/simplecov)
+- Configuração das gemas necessárias para a sprint3(rubycritic/simplecov)
 
