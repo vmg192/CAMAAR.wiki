@@ -30,3 +30,4 @@ Mudanças feitas durante a refatoração, por cada participante:
 ### [Infra](https://github.com/vmg192/CAMAAR/tree/chore/simplecov-config)
 - Configuração das gemas necessárias para a sprint3(rubycritic/simplecov)
 
+## William Alves Virissimo (SM)
