@@ -31,3 +31,5 @@ Mudanças feitas durante a refatoração, por cada participante:
 - Configuração das gemas necessárias para a sprint3(rubycritic/simplecov)
 
 ## William Alves Virissimo (SM)
+- Atualizada as informações das minhas atribuições referente a sprint 2 
+
