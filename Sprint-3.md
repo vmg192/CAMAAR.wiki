@@ -18,3 +18,15 @@ Mudanças feitas durante a refatoração, por cada participante:
 ### Infraestrutura
 - `reset_db.sh` e `seeds.rb`: corrigido para ter todos os usuários iniciais
 
+## [Marcos André Batista Ribeiro]:
+
+### [Testes rspec com cobertura > 90 %](https://github.com/vmg192/CAMAAR/tree/test/rspec-controllers-concern)
+- `spec/controllers/concerns/authenticatable_spec.rb`
+- `spec/controllers/concerns/authentication_spec.rb`
+
+### [Aplicação](https://github.com/vmg192/CAMAAR/tree/correcao/corrige-bugs-ui%2395)
+- Correção de problemas na interface de usuário e limpeza de arquivos em locais inadequados
+
+### [Infra](https://github.com/vmg192/CAMAAR/tree/chore/simplecov-config)
+- Configuração das gemas necessárias para a sprint3, (rubycritic/simplecov)
+
