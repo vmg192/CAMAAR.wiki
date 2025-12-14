@@ -62,4 +62,4 @@ Implementado o componente visual do dashboard admin de acordo com o figma.
 
 William alves virissimo: #49,#55,#48,#47,#50,#54,#53,#52
 
-* Fiz as minha implementações nas branches branch_william_1_arrumada, branch_william_1, branch-william-1, branch_william1
+* Fiz as minhas implementações nas branches branch_william_1_arrumada, branch_william_1, branch-william-1, branch_william1
