@@ -62,4 +62,10 @@ Implementado o componente visual do dashboard admin de acordo com o figma.
 
 William alves virissimo: #49,#55,#48,#47,#50,#54,#53,#52
 
-* Fiz as minhas implementações nas branches branch_william_1_arrumada, branch_william_1, branch-william-1, branch_william1
+* Fiz as minhas implementações nas branches branch_william_1_arrumada, branch_william_1, branch-william-1, branch_william.
+- implementei  Resposta de Formulários (Aluno/Professor) 
+* Arquivos BDD: features/responder_formulario.feature, features/visualização_formulário.feature.
+* Tarefas (Backlog -> Doing): Listagem de formulários pendentes para o aluno; Tela de resposta (renderizar as questões do template); Salvar respostas no banco (Modelo Resposta vinculado a Aluno e Formulario); Validar obrigatoriedade das respostas antes de salvar.
+*  Testes RSpec
+*  Model: Garantir que não se pode responder o mesmo formulário duas vezes.
+
