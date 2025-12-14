@@ -3,7 +3,7 @@
 
 Mudanças feitas durante a refatoração, por cada participante:
 
-## Vítor Matos Guimarães:
+## [Vítor Matos Guimarães](https://github.com/vmg192/CAMAAR/tree/vitor_refactor):
 
 ### Testes Cucumber BDD
 - Corrigidos todos os 25 cenários (133 steps) - **100% passando**
