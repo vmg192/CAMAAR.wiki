@@ -18,6 +18,10 @@ Mudanças feitas durante a refatoração, por cada participante:
 ### Infraestrutura
 - `reset_db.sh` e `seeds.rb`: corrigido para ter todos os usuários iniciais
 
+### [Testes Rspec](https://github.com/vmg192/CAMAAR/pull/100)
+`spec/controllers/sigaa_imports_controller_spec.rb`
+`spec/controllers/respostas_controller_spec.rb`
+
 ## Marcos André Batista Ribeiro(PO):
 
 ### [Testes rspec com cobertura > 90 %](https://github.com/vmg192/CAMAAR/tree/test/rspec-controllers-concern)
