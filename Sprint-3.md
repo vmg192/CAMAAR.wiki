@@ -23,9 +23,15 @@ Mudanças feitas durante a refatoração, por cada participante:
 ### [Testes rspec com cobertura > 90 %](https://github.com/vmg192/CAMAAR/tree/test/rspec-controllers-concern)
 - `spec/controllers/concerns/authenticatable_spec.rb`
 - `spec/controllers/concerns/authentication_spec.rb`
+- `spec/controllers/pages_controller_spec.rb`
+- `spec/controllers/passwords_controller_spec.rb`
+- `spec/controllers/sessions_controller_spec.rb`
 
 ### [Aplicação](https://github.com/vmg192/CAMAAR/tree/correcao/corrige-bugs-ui%2395)
 - Correção de problemas na interface de usuário e limpeza de arquivos em locais inadequados
+- `app/views`: Adicionado `<% content_for :page_title, "Nome da pagina" %>` para específicar os nomes das "tab names" e tornar o header dinamico
+- `app/helpers/application_helper.rb`: Adicionado helper para acrescentar estados de ativo e inativo dos botões no menu lateral
+- `app/controllers/passwords_controller.rb`: correção do layout utilizado.
 
 ### [Infra](https://github.com/vmg192/CAMAAR/tree/chore/simplecov-config)
 - Configuração das gemas necessárias para a sprint3(rubycritic/simplecov)
