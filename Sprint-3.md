@@ -47,3 +47,19 @@ Mudanças feitas durante a refatoração, por cada participante:
 ### [Testes rspec com cobertura > 90 %](https://github.com/vmg192/CAMAAR/tree/sprint3-william)
 - `spec/controllers/avaliacao_controller_spec.rb`
 - `spec/controllers/modelos_controller_spec.rb`
+
+## [Bruno Tarquinio Silva](https://github.com/vmg192/CAMAAR/tree/bruno_sprint_3):
+
+### Testes Rspec com cobertura ≅ 100%
+
+- `spec/models/modelo_spec.rb`
+- `spec/models/submissao_spec.rb`
+- `spec/controllers/home_controller_spec.rb`
+- `spec/requests/avaliacoes_spec.rb`
+
+### Refatoração e Documentação
+
+- `app/models/pergunta.rb`: Refatoração para remover código duplicado
+- `app/models/modelo.rb`: Correção no método clonar_com_perguntas
+- `Documentação`: Implementação de documentação via RDoc descrevendo métodos, argumentos e retornos nas classes Modelo, Pergunta e User.
+- `Rubycritic`: Garantia de nota A do Rubycritic nos arquivos refatorados e aplicação de correções de rubocop lint no projeto.
