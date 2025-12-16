@@ -40,6 +40,8 @@ Mudanças feitas durante a refatoração, por cada participante:
 ### [Infra](https://github.com/vmg192/CAMAAR/tree/chore/simplecov-config)
 - Configuração das gemas necessárias para a sprint3(rubycritic/simplecov)
 
-## William Alves Virissimo (SM)
-- Atualizada as informações da wiki sprint 2 com as respectivas atribuições e que foram concluidas de minha parte  
-
+## [William Alves Virissimo (SM)](https://github.com/vmg192/CAMAAR/tree/sprint3-william):
+- Atualizada as informações da wiki sprint 2 com as respectivas atribuições e que foram concluidas de minha parte
+### [Testes rspec com cobertura > 90 %](https://github.com/vmg192/CAMAAR/tree/sprint3-william)
+- `spec/controllers/avaliacao_controller_spec.rb`
+- `spec/controllers/modelos_controller_spec.rb`
