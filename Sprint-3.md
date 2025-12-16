@@ -22,6 +22,8 @@ Mudanças feitas durante a refatoração, por cada participante:
 `spec/controllers/sigaa_imports_controller_spec.rb`
 `spec/controllers/respostas_controller_spec.rb`
 
+### [Rdoc](https://github.com/vmg192/CAMAAR/pull/102)
+
 ## Marcos André Batista Ribeiro(PO):
 
 ### [Testes rspec com cobertura > 90 %](https://github.com/vmg192/CAMAAR/tree/test/rspec-controllers-concern)
